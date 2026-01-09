@@ -12,7 +12,7 @@ app.use(express.json());
 
 // The client gets the API key from the environment variable `GEMINI_API_KEY`.
 const ai = new GoogleGenAI({
-  apiKey: "AIzaSyDxIZp-Z6YRt-QlitD7Mm2GjSdwwOI1fSE"
+  apiKey: ""
 });
 
 if (!process.env.GEMINI_API_KEY) {
